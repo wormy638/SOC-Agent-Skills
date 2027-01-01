@@ -25,16 +25,16 @@ Use case: onboard analysts, standardize detection engineering, build threat hunt
 
 | # | Skill | Category | Risk | Description |
 |---|-------|----------|------|-------------|
-| 1 | [SIEM Engineering](siem-engineering-sentinel-splunk-chronicle) | SIEM Architecture | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Multi-platform SIEM architecture (Sentinel/Splunk/Chronicle), OCSF/ASIM/CIM/UDM normalization, detection-as-code CI/CD, log cost optimization |
-| 2 | [Detection as Code & Sigma/SOAR](detection-as-code-sigma-soar) | Detection Engineering | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Sigma rule development, CI/CD pipelines, SOAR playbooks, MITRE coverage automation, rule testing frameworks |
-| 3 | [EDR Endpoint Telemetry](edr-endpoint-telemetry-engineering) | Endpoint Security | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Sysmon, Elastic Defend, CrowdStrike, Defender for Endpoint, Velociraptor: collection, parsing, detection |
-| 4 | [Enterprise DFIR](enterprise-dfir-windows-cloud-linux) | Incident Response | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Windows/Linux/Cloud forensics, timeline analysis, evidence handling, cloud investigation (AWS/Azure/GCP) |
-| 5 | [CTI STIX/MISP/OpenCTI](cti-stix-misp-opencti) | Threat Intelligence | <img src="https://cdn.boxicons.com/svg/regular/bx-error-alt.svg" width="16" height="16" alt="High"> High | STIX 2.1, MISP, OpenCTI, TAXII, intel enrichment, IOC sharing, threat modeling |
-| 6 | [Network IDS/NSM](network-ids-nsm-zeek-suricata) | Network Security | <img src="https://cdn.boxicons.com/svg/regular/bx-error-alt.svg" width="16" height="16" alt="High"> High | Zeek, Suricata, NetFlow, PCAP analysis, protocol parsing, encrypted traffic analysis |
-| 7 | [Purple Team Adversary Emulation](purple-team-adversary-emulation) | Adversary Emulation | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | BAS, Caldera, Atomic Red Team, Red Team collaboration, detection validation, ATT&CK mapping |
-| 8 | [Vulnerability Management](vulnerability-management-kev-epss-ssvc) | Vuln Management | <img src="https://cdn.boxicons.com/svg/regular/bx-error-alt.svg" width="16" height="16" alt="High"> High | KEV, EPSS, SSVC, risk-based prioritization, patch management, SLAs, reporting |
-| 9 | [AD/Entra Hardening & PAM](ad-entra-defensive-hardening-pam) | Identity Security | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Tier 0/1/2 admin, AD CS PKI, BloodHound remediation, PAM (CyberArk/BeyondTrust/Teleport) |
-| 10 | [IEC 62443 OT/ICS Defense](iec62443-ot-ics-defense) | OT/ICS Security | <img src="https://cdn.boxicons.com/svg/regular/bx-error-alt.svg" width="16" height="16" alt="High"> High | IEC 62443, Purdue model, OT network monitoring, ICS protocol analysis, safety systems |
+| 1 | [SIEM Engineering](siem-engineering-sentinel-splunk-chronicle) | SIEM Architecture | ![Critical](https://img.shields.io/badge/Critical-red) | Multi-platform SIEM architecture (Sentinel/Splunk/Chronicle), OCSF/ASIM/CIM/UDM normalization, detection-as-code CI/CD, log cost optimization |
+| 2 | [Detection as Code & Sigma/SOAR](detection-as-code-sigma-soar) | Detection Engineering | ![Critical](https://img.shields.io/badge/Critical-red) | Sigma rule development, CI/CD pipelines, SOAR playbooks, MITRE coverage automation, rule testing frameworks |
+| 3 | [EDR Endpoint Telemetry](edr-endpoint-telemetry-engineering) | Endpoint Security | ![Critical](https://img.shields.io/badge/Critical-red) | Sysmon, Elastic Defend, CrowdStrike, Defender for Endpoint, Velociraptor: collection, parsing, detection |
+| 4 | [Enterprise DFIR](enterprise-dfir-windows-cloud-linux) | Incident Response | ![Critical](https://img.shields.io/badge/Critical-red) | Windows/Linux/Cloud forensics, timeline analysis, evidence handling, cloud investigation (AWS/Azure/GCP) |
+| 5 | [CTI STIX/MISP/OpenCTI](cti-stix-misp-opencti) | Threat Intelligence | ![High](https://img.shields.io/badge/High-orange) | STIX 2.1, MISP, OpenCTI, TAXII, intel enrichment, IOC sharing, threat modeling |
+| 6 | [Network IDS/NSM](network-ids-nsm-zeek-suricata) | Network Security | ![High](https://img.shields.io/badge/High-orange) | Zeek, Suricata, NetFlow, PCAP analysis, protocol parsing, encrypted traffic analysis |
+| 7 | [Purple Team Adversary Emulation](purple-team-adversary-emulation) | Adversary Emulation | ![Critical](https://img.shields.io/badge/Critical-red) | BAS, Caldera, Atomic Red Team, Red Team collaboration, detection validation, ATT&CK mapping |
+| 8 | [Vulnerability Management](vulnerability-management-kev-epss-ssvc) | Vuln Management | ![High](https://img.shields.io/badge/High-orange) | KEV, EPSS, SSVC, risk-based prioritization, patch management, SLAs, reporting |
+| 9 | [AD/Entra Hardening & PAM](ad-entra-defensive-hardening-pam) | Identity Security | ![Critical](https://img.shields.io/badge/Critical-red) | Tier 0/1/2 admin, AD CS PKI, BloodHound remediation, PAM (CyberArk/BeyondTrust/Teleport) |
+| 10 | [IEC 62443 OT/ICS Defense](iec62443-ot-ics-defense) | OT/ICS Security | ![High](https://img.shields.io/badge/High-orange) | IEC 62443, Purdue model, OT network monitoring, ICS protocol analysis, safety systems |
 
 ---
 
@@ -194,13 +194,3 @@ Free for commercial use, modification, and distribution. Attribution appreciated
 - Issues: [GitHub Issues](https://github.com/wormy638/SOC-Agent-Skills/issues)
 - Discussions: [GitHub Discussions](https://github.com/wormy638/SOC-Agent-Skills/discussions)
 - Security: Report vulnerabilities privately via [GitHub Security Advisories](https://github.com/wormy638/SOC-Agent-Skills/security/advisories)
-
----
-
-<div align="center">
-
-Built by SOC practitioners, for SOC practitioners.
-
-Last updated: December 2024 • 10 Skills • 3 Platforms • 1 Mission
-
-</div>
