@@ -1,165 +1,81 @@
-# SOC Agent Skills
+# 🛡️ SOC Agent Skills
 
-Production-ready skill modules for Microsoft Sentinel, Splunk, and Google Chronicle SIEM engineering: detection-as-code, threat hunting, EDR telemetry, DFIR, CTI, OT/ICS defense, purple teaming, and vulnerability management.
+> Agentic skills engineered for Microsoft Sentinel, Splunk, and Google Chronicle SIEM engineering: detection-as-code, threat hunting, EDR telemetry, DFIR, CTI, OT/ICS defense, purple teaming, and vulnerability management.  
+> **10 Skills** · **3 SIEM Platforms** · **100+ MITRE ATT&CK Techniques** · **Production-Ready KQL/SPL/YARA-L/Sigma** · Authored to [SKILL.md](SKILL.md) standard
 
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Skills: 10](https://img.shields.io/badge/Skills-10-brightgreen.svg) ![Platform: Sentinel](https://img.shields.io/badge/Platform-Sentinel-0078D4.svg) ![Platform: Splunk](https://img.shields.io/badge/Platform-Splunk-000000.svg) ![Platform: Chronicle](https://img.shields.io/badge/Platform-Chronicle-4285F4.svg) ![Framework: MITRE ATT&CK](https://img.shields.io/badge/Framework-MITRE%20ATT%26CK-red.svg) ![Status: Production](https://img.shields.io/badge/Status-Production-success.svg)
-
----
-
-## Overview
-
-This repository contains 10 modular, vendor-agnostic skill modules for Blue Team SOC operations across three major SIEM platforms. Each skill is a self-contained reference guide with:
-
-- Prerequisites and access requirements: what you need before starting
-- Core technical content: deep-dive modules with hands-on labs
-- Production-ready code: KQL, SPL, YARA-L, Sigma, Python, PowerShell
-- Validation criteria: measurable quality gates
-- MITRE ATT&CK mapping: technique coverage per skill
-- Cross-references: related skills for learning paths
-
-Use case: onboard analysts, standardize detection engineering, build threat hunting programs, mature SOC capabilities.
+Every skill bundles:
+- 📄 **`SKILL.md`** — Operating rules, prerequisites, core content, validation criteria, MITRE ATT&CK mappings, cross-references, and limitations.
+- 📚 **`references/*.md`** — Deep-dive technical reference guides (zero docs-only stubs).
+- 🐍 **`scripts/*.py`** — Python 3.10+ standard-library helper scripts with `--help` and offline `--demo` modes.
 
 ---
 
-## Skills Catalog
+## 🚀 How to Use
 
-| # | Skill | Category | Risk | Description |
-|---|-------|----------|------|-------------|
-| 1 | [SIEM Engineering](siem-engineering-sentinel-splunk-chronicle) | SIEM Architecture | ![Critical](https://img.shields.io/badge/Critical-red) | Multi-platform SIEM architecture (Sentinel/Splunk/Chronicle), OCSF/ASIM/CIM/UDM normalization, detection-as-code CI/CD, log cost optimization |
-| 2 | [Detection as Code & Sigma/SOAR](detection-as-code-sigma-soar) | Detection Engineering | ![Critical](https://img.shields.io/badge/Critical-red) | Sigma rule development, CI/CD pipelines, SOAR playbooks, MITRE coverage automation, rule testing frameworks |
-| 3 | [EDR Endpoint Telemetry](edr-endpoint-telemetry-engineering) | Endpoint Security | ![Critical](https://img.shields.io/badge/Critical-red) | Sysmon, Elastic Defend, CrowdStrike, Defender for Endpoint, Velociraptor: collection, parsing, detection |
-| 4 | [Enterprise DFIR](enterprise-dfir-windows-cloud-linux) | Incident Response | ![Critical](https://img.shields.io/badge/Critical-red) | Windows/Linux/Cloud forensics, timeline analysis, evidence handling, cloud investigation (AWS/Azure/GCP) |
-| 5 | [CTI STIX/MISP/OpenCTI](cti-stix-misp-opencti) | Threat Intelligence | ![High](https://img.shields.io/badge/High-orange) | STIX 2.1, MISP, OpenCTI, TAXII, intel enrichment, IOC sharing, threat modeling |
-| 6 | [Network IDS/NSM](network-ids-nsm-zeek-suricata) | Network Security | ![High](https://img.shields.io/badge/High-orange) | Zeek, Suricata, NetFlow, PCAP analysis, protocol parsing, encrypted traffic analysis |
-| 7 | [Purple Team Adversary Emulation](purple-team-adversary-emulation) | Adversary Emulation | ![Critical](https://img.shields.io/badge/Critical-red) | BAS, Caldera, Atomic Red Team, Red Team collaboration, detection validation, ATT&CK mapping |
-| 8 | [Vulnerability Management](vulnerability-management-kev-epss-ssvc) | Vuln Management | ![High](https://img.shields.io/badge/High-orange) | KEV, EPSS, SSVC, risk-based prioritization, patch management, SLAs, reporting |
-| 9 | [AD/Entra Hardening & PAM](ad-entra-defensive-hardening-pam) | Identity Security | ![Critical](https://img.shields.io/badge/Critical-red) | Tier 0/1/2 admin, AD CS PKI, BloodHound remediation, PAM (CyberArk/BeyondTrust/Teleport) |
-| 10 | [IEC 62443 OT/ICS Defense](iec62443-ot-ics-defense) | OT/ICS Security | ![High](https://img.shields.io/badge/High-orange) | IEC 62443, Purdue model, OT network monitoring, ICS protocol analysis, safety systems |
+### Option 1: Use Standalone (Any AI Coding Agent or CLI)
 
----
+Each skill directory under `skills/<skill-name>/` is completely self-contained (`SKILL.md` + `references/` + `scripts/`) and works independently with any agent that supports the `SKILL.md` standard (Google Antigravity, Claude Code, Codex, Cursor, Gemini CLI, etc.).
 
-## Quick Start
+1. **Clone this repository:**
+   ```bash
+   git clone https://github.com/wormy638/SOC-Agent-Skills.git
+   cd SOC-Agent-Skills
+   ```
 
-### Prerequisites
+2. **Install one or all skills into your agent's skills directory:**
+   - **Google Antigravity (global):** copy `skills/<skill-name>` into `~/.gemini/config/skills/`
+   - **Claude Code (global / project):** copy `skills/<skill-name>` into `~/.claude/skills/` or `.claude/skills/`
+   - **Cursor / Codex / Gemini CLI:** copy `skills/<skill-name>` into your workspace's `.cursor/skills/` or `.agents/skills/` folder
 
-- Access to at least one SIEM platform (Sentinel, Splunk, or Chronicle)
-- MITRE ATT&CK Navigator for coverage mapping
-- Git for detection-as-code workflows
-- Python 3.10+ for automation scripts
+   ```bash
+   # Example: install a single skill globally for Antigravity
+   cp -r skills/siem-engineering-sentinel-splunk-chronicle ~/.gemini/config/skills/
 
-### Repository Structure
+   # Example: install all 10 skills globally
+   cp -r skills/* ~/.gemini/config/skills/
+   ```
 
-```
-blue-team-soc/
-├── siem-engineering-sentinel-splunk-chronicle/    # SIEM architecture & pipelines
-├── detection-as-code-sigma-soar/                   # Sigma rules & SOAR
-├── edr-endpoint-telemetry-engineering/             # EDR collection & detection
-├── enterprise-dfir-windows-cloud-linux/            # DFIR across environments
-├── cti-stix-misp-opencti/                          # Threat intel platforms
-├── network-ids-nsm-zeek-suricata/                  # Network monitoring
-├── purple-team-adversary-emulation/                # BAS & validation
-├── vulnerability-management-kev-epss-ssvc/         # Risk-based vuln mgmt
-├── ad-entra-defensive-hardening-pam/               # Identity hardening
-└── iec62443-ot-ics-defense/                        # OT/ICS security
-```
-
-### Learning Paths
-
-#### SOC Analyst to Detection Engineer
-
-1. SIEM Engineering (foundation)
-2. Detection as Code & Sigma/SOAR
-3. EDR Endpoint Telemetry
-4. Purple Team Adversary Emulation
-
-#### Incident Responder to DFIR Specialist
-
-1. Enterprise DFIR
-2. Network IDS/NSM
-3. CTI STIX/MISP/OpenCTI
-4. SIEM Engineering (query optimization)
-
-#### Vulnerability Manager to Risk-Based Program
-
-1. Vulnerability Management (KEV/EPSS/SSVC)
-2. SIEM Engineering (vuln data ingestion)
-3. Purple Team (exploit validation)
-4. CTI (threat context)
-
-#### OT/ICS Security Engineer
-
-1. IEC 62443 OT/ICS Defense
-2. Network IDS/NSM (OT protocols)
-3. SIEM Engineering (OT log sources)
-4. Purple Team (ICS adversary emulation)
+3. **Run any Python helper script directly (no `pip install` required):**
+   Every helper script uses Python 3.10+ standard library only and includes an offline `--demo` mode:
+   ```bash
+   python3 skills/siem-engineering-sentinel-splunk-chronicle/scripts/log_cost_optimizer.py --demo
+   python3 skills/detection-as-code-sigma-soar/scripts/sigma_validator.py --demo
+   python3 skills/edr-endpoint-telemetry-engineering/scripts/sysmon_parser.py --demo
+   ```
 
 ---
 
-## Platform Coverage Matrix
+## 🌐 SOC Detection & Response Engineering (10 Skills)
 
-| Capability | Microsoft Sentinel | Splunk Enterprise | Google Chronicle |
-|------------|-------------------|-------------------|------------------|
-| Query Language | KQL | SPL | YARA-L 2.0 |
-| Data Model | ASIM | CIM | UDM |
-| Normalization | ASIM Parsers | CIM Add-ons | UDM Field Mapping |
-| Detection Rules | Analytics Rules | Correlation Searches | Rules Engine |
-| SOAR | Logic Apps/Playbooks | Splunk SOAR | Chronicle SOAR |
-| Threat Intel | Built-in + STIX/TAXII | ES Threat Intel | Built-in + VirusTotal |
-| Cost Model | Per GB ingested | Per GB/day indexed | Per GB ingested |
-| Deployment | Azure-native | On-prem/Cloud/Hybrid | Cloud-native (GCP) |
-
-All skills provide tri-platform implementations: write once (Sigma), deploy everywhere.
-
----
-
-## Key Features
-
-### Detection-as-Code First
-
-Sigma rules as source of truth. GitHub Actions CI/CD for validation and conversion. Automated testing against SIEM staging environments. Version-controlled, peer-reviewed, rollback-ready.
-
-### MITRE ATT&CK Native
-
-Every detection tagged with technique IDs. Coverage layer generation (Navigator JSON). Gap analysis with priority scoring. Atomic Red Team validation per technique.
-
-### Cost-Aware Engineering
-
-Log tiering strategies (Hot/Warm/Cold/Archive). Parsing at ingest vs. query-time enrichment. Field reduction over 50% at ingestion. Daily ingestion budgeting with 80% alerts.
-
-### Continuous Validation
-
-Atomic Red Team test execution. SIEM detection verification post-test. False positive tracking dashboards. Detection rule performance SLAs (under 30s Sentinel, under 60s Splunk).
-
-### Enterprise-Grade
-
-RBAC-aware (admin/engineer/analyst roles). Multi-tenant and multi-environment support. Compliance mapping (NIST CSF, ISO 27001, SOC 2). Audit-ready documentation.
+| # | Skill | Platforms / Standards | What It Covers | Helper Scripts |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | 🏗️ **[siem-engineering-sentinel-splunk-chronicle](siem-engineering-sentinel-splunk-chronicle/SKILL.md)** | Microsoft Sentinel (KQL/ASIM), Splunk Enterprise (SPL/CIM), Google Chronicle (YARA-L 2.0/UDM) | Multi-platform SIEM architecture, OCSF/ASIM/CIM/UDM normalization, detection-as-code CI/CD pipelines, log tiering (Hot/Warm/Cold/Archive), parsing at ingest vs. query-time, field reduction >50%, daily ingestion budgeting, RBAC-aware roles, multi-tenant support, compliance mapping (NIST CSF, ISO 27001, SOC 2). | `log_cost_optimizer.py`<br>`asim_mapper.py` |
+| 2 | 🎯 **[detection-as-code-sigma-soar](detection-as-code-sigma-soar/SKILL.md)** | Sigma, SOAR (Logic Apps, Splunk SOAR, Chronicle SOAR), GitHub Actions CI/CD | Sigma rule development lifecycle, rule testing frameworks, CI/CD validation & conversion pipelines, MITRE ATT&CK coverage automation, SOAR playbook authoring, false positive tracking, detection rule performance SLAs (<30s Sentinel, <60s Splunk), version-controlled peer-reviewed rollback-ready. | `sigma_validator.py`<br>`mitre_coverage.py` |
+| 3 | 🖥️ **[edr-endpoint-telemetry-engineering](edr-endpoint-telemetry-engineering/SKILL.md)** | Sysmon, Elastic Defend, CrowdStrike, Defender for Endpoint, Velociraptor | EDR collection & parsing strategies, Sysmon event ID optimization, Elastic Defend policy tuning, CrowdStrike FDR/ZTA, Defender for Endpoint ATP, Velociraptor artifact collection, process tree reconstruction, command-line auditing, DLL hijack detection, living-off-the-land binary hunting. | `sysmon_parser.py`<br>`process_tree_builder.py` |
+| 4 | 🔍 **[enterprise-dfir-windows-cloud-linux](enterprise-dfir-windows-cloud-linux/SKILL.md)** | Windows, Linux, AWS, Azure, GCP, KAPE, Velociraptor, Plaso, Hayabusa | Cross-platform forensics: Windows (EVTX, MFT, USN Jrnl, Prefetch, SRUM, Amcache), Linux (auditd, systemd, /var/log, ext4 inodes), Cloud (CloudTrail, Azure Activity Log, GCP Audit Logs), timeline analysis (Plaso/log2timeline), evidence handling & chain of custody, cloud investigation playbooks. | `timeline_correlator.py`<br>`cloud_evidence_collector.py` |
+| 5 | 📡 **[cti-stix-misp-opencti](cti-stix-misp-opencti/SKILL.md)** | STIX 2.1, MISP, OpenCTI, TAXII 2.1, MITRE ATT&CK, STIX Patterning | Threat intel platform deployment, STIX 2.1 object modeling (SDOs/SCOs), MISP instance hardening, OpenCTI graph analytics, TAXII collection/pull, IOC enrichment pipelines, threat modeling (Diamond Model, Kill Chain), intel sharing communities, STIX patterning for detection. | `stix_bundle_validator.py`<br>`ioc_enricher.py` |
+| 6 | 🌐 **[network-ids-nsm-zeek-suricata](network-ids-nsm-zeek-suricata/SKILL.md)** | Zeek, Suricata, NetFlow/IPFIX, PCAP, TLS 1.3, JA3/JA3S | Network protocol parsing (Zeek scripts), Suricata rule development (multi-threading, Hyperscan), encrypted traffic analysis (JA3 fingerprinting, SNI extraction), NetFlow/IPFIX collector design, PCAP triage workflows, protocol anomaly detection, east-west visibility, sensor placement strategy. | `zeek_log_parser.py`<br>`ja3_fingerprinter.py` |
+| 7 | ⚔️ **[purple-team-adversary-emulation](purple-team-adversary-emulation/SKILL.md)** | BAS, Caldera, Atomic Red Team, MITRE ATT&CK, Red Team collaboration | Breach & Attack Simulation platforms, Caldera adversary profiles, Atomic Red Team test execution, detection validation methodology, ATT&CK technique mapping per test, Red/Blue collaboration workflows, continuous validation pipelines, false positive reduction, detection rule performance tracking. | `atomic_test_runner.py`<br>`detection_validator.py` |
+| 8 | 📊 **[vulnerability-management-kev-epss-ssvc](vulnerability-management-kev-epss-ssvc/SKILL.md)** | CISA KEV, EPSS, SSVC, CVE, NVD, patch management | Risk-based prioritization: KEV exploitation evidence, EPSS probability scoring, SSVC decision trees (DECIDE/TAG/DEPLOY/TRACK), patch management SLAs, compensating controls, vulnerability reporting dashboards, asset criticality weighting, exception management workflows. | `kev_epss_correlator.py`<br>`ssvc_decision_tree.py` |
+| 9 | 🔐 **[ad-entra-defensive-hardening-pam](ad-entra-defensive-hardening-pam/SKILL.md)** | AD Tier 0/1/2, AD CS PKI, Entra ID, BloodHound, CyberArk, BeyondTrust, Teleport | Tiered administration model, AD CS PKI hardening (ESC1-ESC11), Entra ID Conditional Access, BloodHound attack path remediation, PAM deployment (CyberArk/BeyondTrust/Teleport), Just-In-Time access, LAPS, tier isolation, Kerberos delegation hardening, Golden Ticket mitigation. | `bloodhound_path_analyzer.py`<br>`tier0_auditor.py` |
+| 10 | ⚙️ **[iec62443-ot-ics-defense](iec62443-ot-ics-defense/SKILL.md)** | IEC 62443, Purdue Model, OT protocols (Modbus, DNP3, OPC UA, PROFINET), Safety systems | IEC 62443 SL/CL mapping, Purdue model segmentation (L0-L5), OT network monitoring (passive/active), ICS protocol deep packet inspection, safety system isolation (SIL), IT/OT convergence risks, historian/engineering workstation hardening, incident response in OT environments. | `purdue_mapper.py`<br>`ics_protocol_analyzer.py` |
 
 ---
 
-## Contributing
+## ✅ Security & Quality Assurance
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/new-detection`)
-3. Follow the skill template (see any existing skill)
-4. Validate with CI/CD pipeline
-5. Submit PR with MITRE technique mapping
-
-### Skill Template Requirements
-
-Each skill must include:
-
-- YAML frontmatter (name, description, category, risk, metadata)
-- When to Use / Prerequisites / Core Content / Validation / Best Practices / Related Skills / Limitations / Example
-- MITRE ATT&CK technique mappings
-- Hands-on labs table with difficulty ratings
-- Tri-platform code examples (KQL/SPL/YARA-L or Sigma)
+- **Zero unsafe execution patterns** across all Python helper scripts (no `eval`/`exec`, `subprocess`/`shell=True`, `pickle`, or hardcoded credentials).
+- **Hardened file & network handling:** Output path-traversal guards (`is_relative_to`), strict HTTPS origin validation on paginated API calls, XML `DOCTYPE`/`ENTITY` rejection against entity-expansion DoS.
+- **Offline verification:** Every script compiles cleanly (`python -m py_compile`) and runs offline via `--help` and `--demo`.
+- **MITRE ATT&CK native:** Every detection tagged with technique IDs; coverage layer generation (Navigator JSON); gap analysis with priority scoring; Atomic Red Team validation per technique.
+- **Cost-aware engineering:** Log tiering strategies, parsing at ingest vs. query-time enrichment, field reduction >50% at ingestion, daily ingestion budgeting with 80% alert coverage.
+- **Continuous validation:** Atomic Red Team test execution, SIEM detection verification post-test, false positive tracking dashboards, detection rule performance SLAs.
 
 ---
 
-## Resources
+## 📚 Resources
 
 ### Official Documentation
-
 - [Microsoft Sentinel Docs](https://learn.microsoft.com/azure/sentinel/)
 - [Splunk Docs](https://docs.splunk.com/)
 - [Google Chronicle Docs](https://cloud.google.com/chronicle/docs)
@@ -167,21 +83,19 @@ Each skill must include:
 - [MITRE ATT&CK](https://attack.mitre.org/)
 
 ### Community
-
 - [Sigma Rules Repository](https://github.com/SigmaHQ/sigma)
 - [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)
 - [Caldera](https://github.com/mitre/caldera)
 - [Elastic Detection Rules](https://github.com/elastic/detection-rules)
 
 ### Training
-
 - [Microsoft Sentinel Training](https://learn.microsoft.com/training/paths/microsoft-sentinel/)
 - [Splunk Education](https://www.splunk.com/en_us/training.html)
 - [SANS FOR508/SEC555](https://www.sans.org/)
 
 ---
 
-## License
+## 📄 License
 
 MIT License: see [LICENSE](LICENSE) for details.
 
@@ -189,7 +103,7 @@ Free for commercial use, modification, and distribution. Attribution appreciated
 
 ---
 
-## Support
+## 🆘 Support
 
 - Issues: [GitHub Issues](https://github.com/wormy638/SOC-Agent-Skills/issues)
 - Discussions: [GitHub Discussions](https://github.com/wormy638/SOC-Agent-Skills/discussions)
