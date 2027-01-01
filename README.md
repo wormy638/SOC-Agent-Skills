@@ -2,7 +2,7 @@
 
 Production-ready skill modules for Microsoft Sentinel, Splunk, and Google Chronicle SIEM engineering: detection-as-code, threat hunting, EDR telemetry, DFIR, CTI, OT/ICS defense, purple teaming, and vulnerability management.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9v8"></path><path d="M14 9v8"></path><path d="M18 9v8"></path></svg>License: MIT | <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>10 Skills | <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Sentinel | <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Splunk | <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Chronicle | <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>MITRE ATT&CK | <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><circle cx="12" cy="12" r="10"></circle><path d="M9 12l2 2 4-4"></path></svg>Production
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Skills: 10](https://img.shields.io/badge/Skills-10-brightgreen.svg) ![Platform: Sentinel](https://img.shields.io/badge/Platform-Sentinel-0078D4.svg) ![Platform: Splunk](https://img.shields.io/badge/Platform-Splunk-000000.svg) ![Platform: Chronicle](https://img.shields.io/badge/Platform-Chronicle-4285F4.svg) ![Framework: MITRE ATT&CK](https://img.shields.io/badge/Framework-MITRE%20ATT%26CK-red.svg) ![Status: Production](https://img.shields.io/badge/Status-Production-success.svg)
 
 ---
 
@@ -25,16 +25,16 @@ Use case: onboard analysts, standardize detection engineering, build threat hunt
 
 | # | Skill | Category | Risk | Description |
 |---|-------|----------|------|-------------|
-| 1 | [SIEM Engineering](siem-engineering-sentinel-splunk-chronicle) | SIEM Architecture | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #dc2626;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> Critical | Multi-platform SIEM architecture (Sentinel/Splunk/Chronicle), OCSF/ASIM/CIM/UDM normalization, detection-as-code CI/CD, log cost optimization |
-| 2 | [Detection as Code & Sigma/SOAR](detection-as-code-sigma-soar) | Detection Engineering | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #dc2626;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> Critical | Sigma rule development, CI/CD pipelines, SOAR playbooks, MITRE coverage automation, rule testing frameworks |
-| 3 | [EDR Endpoint Telemetry](edr-endpoint-telemetry-engineering) | Endpoint Security | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #dc2626;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> Critical | Sysmon, Elastic Defend, CrowdStrike, Defender for Endpoint, Velociraptor: collection, parsing, detection |
-| 4 | [Enterprise DFIR](enterprise-dfir-windows-cloud-linux) | Incident Response | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #dc2626;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> Critical | Windows/Linux/Cloud forensics, timeline analysis, evidence handling, cloud investigation (AWS/Azure/GCP) |
-| 5 | [CTI STIX/MISP/OpenCTI](cti-stix-misp-opencti) | Threat Intelligence | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #ea580c;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> High | STIX 2.1, MISP, OpenCTI, TAXII, intel enrichment, IOC sharing, threat modeling |
-| 6 | [Network IDS/NSM](network-ids-nsm-zeek-suricata) | Network Security | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #ea580c;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> High | Zeek, Suricata, NetFlow, PCAP analysis, protocol parsing, encrypted traffic analysis |
-| 7 | [Purple Team Adversary Emulation](purple-team-adversary-emulation) | Adversary Emulation | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #dc2626;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> Critical | BAS, Caldera, Atomic Red Team, Red Team collaboration, detection validation, ATT&CK mapping |
-| 8 | [Vulnerability Management](vulnerability-management-kev-epss-ssvc) | Vuln Management | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #ea580c;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> High | KEV, EPSS, SSVC, risk-based prioritization, patch management, SLAs, reporting |
-| 9 | [AD/Entra Hardening & PAM](ad-entra-defensive-hardening-pam) | Identity Security | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #dc2626;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> Critical | Tier 0/1/2 admin, AD CS PKI, BloodHound remediation, PAM (CyberArk/BeyondTrust/Teleport) |
-| 10 | [IEC 62443 OT/ICS Defense](iec62443-ot-ics-defense) | OT/ICS Security | <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; color: #ea580c;"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> High | IEC 62443, Purdue model, OT network monitoring, ICS protocol analysis, safety systems |
+| 1 | [SIEM Engineering](siem-engineering-sentinel-splunk-chronicle) | SIEM Architecture | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Multi-platform SIEM architecture (Sentinel/Splunk/Chronicle), OCSF/ASIM/CIM/UDM normalization, detection-as-code CI/CD, log cost optimization |
+| 2 | [Detection as Code & Sigma/SOAR](detection-as-code-sigma-soar) | Detection Engineering | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Sigma rule development, CI/CD pipelines, SOAR playbooks, MITRE coverage automation, rule testing frameworks |
+| 3 | [EDR Endpoint Telemetry](edr-endpoint-telemetry-engineering) | Endpoint Security | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Sysmon, Elastic Defend, CrowdStrike, Defender for Endpoint, Velociraptor: collection, parsing, detection |
+| 4 | [Enterprise DFIR](enterprise-dfir-windows-cloud-linux) | Incident Response | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Windows/Linux/Cloud forensics, timeline analysis, evidence handling, cloud investigation (AWS/Azure/GCP) |
+| 5 | [CTI STIX/MISP/OpenCTI](cti-stix-misp-opencti) | Threat Intelligence | <img src="https://cdn.boxicons.com/svg/regular/bx-error-alt.svg" width="16" height="16" alt="High"> High | STIX 2.1, MISP, OpenCTI, TAXII, intel enrichment, IOC sharing, threat modeling |
+| 6 | [Network IDS/NSM](network-ids-nsm-zeek-suricata) | Network Security | <img src="https://cdn.boxicons.com/svg/regular/bx-error-alt.svg" width="16" height="16" alt="High"> High | Zeek, Suricata, NetFlow, PCAP analysis, protocol parsing, encrypted traffic analysis |
+| 7 | [Purple Team Adversary Emulation](purple-team-adversary-emulation) | Adversary Emulation | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | BAS, Caldera, Atomic Red Team, Red Team collaboration, detection validation, ATT&CK mapping |
+| 8 | [Vulnerability Management](vulnerability-management-kev-epss-ssvc) | Vuln Management | <img src="https://cdn.boxicons.com/svg/regular/bx-error-alt.svg" width="16" height="16" alt="High"> High | KEV, EPSS, SSVC, risk-based prioritization, patch management, SLAs, reporting |
+| 9 | [AD/Entra Hardening & PAM](ad-entra-defensive-hardening-pam) | Identity Security | <img src="https://cdn.boxicons.com/svg/regular/bx-shield-alt-2.svg" width="16" height="16" alt="Critical"> Critical | Tier 0/1/2 admin, AD CS PKI, BloodHound remediation, PAM (CyberArk/BeyondTrust/Teleport) |
+| 10 | [IEC 62443 OT/ICS Defense](iec62443-ot-ics-defense) | OT/ICS Security | <img src="https://cdn.boxicons.com/svg/regular/bx-error-alt.svg" width="16" height="16" alt="High"> High | IEC 62443, Purdue model, OT network monitoring, ICS protocol analysis, safety systems |
 
 ---
 
@@ -65,28 +65,28 @@ blue-team-soc/
 
 ### Learning Paths
 
-#### SOC analyst to detection engineer
+#### SOC Analyst to Detection Engineer
 
 1. SIEM Engineering (foundation)
 2. Detection as Code & Sigma/SOAR
 3. EDR Endpoint Telemetry
 4. Purple Team Adversary Emulation
 
-#### Incident responder to DFIR specialist
+#### Incident Responder to DFIR Specialist
 
 1. Enterprise DFIR
 2. Network IDS/NSM
 3. CTI STIX/MISP/OpenCTI
 4. SIEM Engineering (query optimization)
 
-#### Vulnerability manager to risk-based program
+#### Vulnerability Manager to Risk-Based Program
 
 1. Vulnerability Management (KEV/EPSS/SSVC)
 2. SIEM Engineering (vuln data ingestion)
 3. Purple Team (exploit validation)
 4. CTI (threat context)
 
-#### OT/ICS security engineer
+#### OT/ICS Security Engineer
 
 1. IEC 62443 OT/ICS Defense
 2. Network IDS/NSM (OT protocols)
